@@ -1,0 +1,69 @@
+---
+openapi: 3.0.1
+info:
+  title: FSM Work Order Sync API
+  version: v1
+paths:
+  "/api/v1/work_orders/sync":
+    post:
+      summary: Sync work orders
+      tags:
+      - Work Orders
+      security:
+      - BearerAuth: []
+      parameters: []
+      responses:
+        '200':
+          description: partial success
+        '401':
+          description: unauthorized
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                crew_id:
+                  type: integer
+                technician_id:
+                  type: integer
+                work_orders:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      reference_id:
+                        type: string
+                      client_id:
+                        type: integer
+                      date:
+                        type: string
+                        format: date
+                      consumed_parts:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            part_id:
+                              type: integer
+                            quantity:
+                              type: integer
+                          required:
+                          - part_id
+                          - quantity
+                    required:
+                    - reference_id
+                    - client_id
+                    - date
+                    - consumed_parts
+              required:
+              - crew_id
+              - technician_id
+              - work_orders
+servers:
+- url: http://localhost:3737
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer

@@ -1,0 +1,28 @@
+example_id                                                          | status | run_time        |
+------------------------------------------------------------------- | ------ | --------------- |
+./spec/integration/concurrent_sync_spec.rb[1:1]                     | passed | 0.19965 seconds |
+./spec/models/crew_technician_spec.rb[1:1]                          | passed | 0.00995 seconds |
+./spec/models/inventory_part_spec.rb[1:1]                           | passed | 0.02799 seconds |
+./spec/models/inventory_part_spec.rb[1:2]                           | passed | 0.0262 seconds  |
+./spec/models/work_order_spec.rb[1:1]                               | passed | 0.04852 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:1:1]              | passed | 0.03278 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:1:2]              | passed | 0.03466 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:1:3]              | passed | 0.03213 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:1:4]              | passed | 0.05391 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:1:5]              | passed | 0.02296 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:1:6]              | passed | 0.02186 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:2:1]              | passed | 0.00675 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:3:1]              | passed | 0.02975 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:3:2]              | passed | 0.0162 seconds  |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:3:3]              | passed | 0.01261 seconds |
+./spec/requests/api/v1/work_orders_sync_spec.rb[1:3:4]              | passed | 0.0216 seconds  |
+./spec/requests/api/v1/work_orders_sync_swagger_spec.rb[1:1:1:1:1]  | passed | 0.53754 seconds |
+./spec/requests/api/v1/work_orders_sync_swagger_spec.rb[1:1:1:2:1]  | passed | 0.07701 seconds |
+./spec/services/costing/calculate_cogs_spec.rb[1:1]                 | passed | 0.00173 seconds |
+./spec/services/restock/enqueue_if_needed_spec.rb[1:1]              | passed | 0.03217 seconds |
+./spec/services/restock/enqueue_if_needed_spec.rb[1:2]              | passed | 0.05684 seconds |
+./spec/services/work_orders/batch_sync_service_spec.rb[1:1]         | passed | 0.05549 seconds |
+./spec/services/work_orders/batch_sync_service_spec.rb[1:2]         | passed | 0.03515 seconds |
+./spec/services/work_orders/batch_sync_service_spec.rb[1:3]         | passed | 0.01739 seconds |
+./spec/services/work_orders/process_work_order_service_spec.rb[1:1] | passed | 0.03469 seconds |
+./spec/services/work_orders/process_work_order_service_spec.rb[1:2] | passed | 0.01943 seconds |
